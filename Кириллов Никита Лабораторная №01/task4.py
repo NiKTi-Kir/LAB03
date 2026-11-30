@@ -91,3 +91,4 @@ if __name__ == "__main__":
             print(OUTPUT_ERROR.format(error=e))
     else:
         print(OUTPUT_INVALID_CHOICE)
+        
