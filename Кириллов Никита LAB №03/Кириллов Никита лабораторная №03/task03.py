@@ -98,3 +98,4 @@ if __name__ == "__main__":
     print_result(HEADER_DIVISIBLE, by_3_not_9)
     print_result(HEADER_ABS, abs_gt_20)
     print_result(HEADER_BOTH, both)
+    
