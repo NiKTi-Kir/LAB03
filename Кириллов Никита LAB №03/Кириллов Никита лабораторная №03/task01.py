@@ -50,3 +50,4 @@ if __name__ == "__main__":
     numbers = read_numbers()
     for n in numbers:
         print(OUTPUT_FORMAT.format(n=n, result=classify_number(n)))
+        
