@@ -93,3 +93,4 @@ if __name__ == "__main__":
         print(MSG_NO_LONGEST)
 
     print(HEADER_TOTAL.format(count=total_letters(long_words)))
+    
