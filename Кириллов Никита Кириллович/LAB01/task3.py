@@ -53,3 +53,4 @@ if __name__ == "__main__":
     print(OUTPUT_VOWELS.format(count=vowels))
     print(OUTPUT_CONSONANTS.format(count=consonants))
     print(OUTPUT_PUNCTS.format(count=puncts))
+          
