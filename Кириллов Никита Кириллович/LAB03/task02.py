@@ -78,3 +78,4 @@ if __name__ == "__main__":
     print(HEADER_ORIGINAL)
     for p in products:
         print(p)
+        
