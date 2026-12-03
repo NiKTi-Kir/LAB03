@@ -67,3 +67,4 @@ if __name__ == "__main__":
     print(f"Средний балл по всем студентам: {average:.2f}")
     print(f"Минимальная оценка: {min(all_grades)}")
     print(f"Максимальная оценка: {max(all_grades)}")
+    
