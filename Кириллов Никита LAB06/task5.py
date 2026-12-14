@@ -62,3 +62,4 @@ if __name__ == "__main__":
     for mode in args.mode:
 
         print(f"Найдено {mode}: {stats[mode]}")
+        
